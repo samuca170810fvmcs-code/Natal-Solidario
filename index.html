@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123b2a">
+<meta name="description" content="Ajude o Natal Solidário Barril Fest!">
+<title>Natal Solidário Barril Fest</title>
+<style>
+:root {
+  --green:#123b2a;
+  --green2:#1d593d;
+  --red:#b83232;
+  --gold:#f3c969;
+  --cream:#fffaf0;
+}
+* {box-sizing:border-box}
+body {
+  margin:0;
+  background:var(--cream);
+  color:#1d2b23;
+  font-family:Arial,sans-serif;
+  line-height:1.6;
+}
+.hero {
+  background:linear-gradient(135deg,#0d3022,#1b5638);
+  color:white;
+  text-align:center;
+  padding:65px 20px;
+}
+.hero h1 {
+  font-size:clamp(35px,7vw,65px);
+  line-height:1.1;
+}
+.hero p {font-size:18px}
+.gold {color:var(--gold)}
+.btn {
+  display:inline-block;
+  padding:14px 20px;
+  border-radius:12px;
+  border:0;
+  font-weight:bold;
+  text-decoration:none;
+  cursor:pointer;
+}
+.btn-gold {background:var(--gold);color:#222}
+.btn-red {background:var(--red);color:white}
+.wrap {
+  width:min(95%,950px);
+  margin:auto;
+}
+.card {
+  background:white;
+  padding:25px;
+  border-radius:18px;
+  margin:20px 0;
+  box-shadow:0 5px 20px #00000010;
+}
+h2 {color:var(--green)}
+.amount {
+  font-size:42px;
+  font-weight:bold;
+  color:var(--green);
+}
+.progress {
+  height:14px;
+  background:#e9eee8;
+  border-radius:20px;
+  overflow:hidden;
+  margin:15px 0;
+}
+.progress span {
+  display:block;
+  width:0%;
+  height:100%;
+  background:var(--gold);
+}
+.pixbox {
+  background:#f5f8f2;
+  border:1px dashed #a8b9a8;
+  border-radius:15px;
+  padding:18px;
+  margin:15px 0;
+}
+.pixkey {
+  font-size:23px;
+  font-weight:bold;
+  word-break:break-word;
+}
+.items {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+}
+.item {
+  background:#f8f6ef;
+  padding:15px;
+  border-radius:12px;
+}
+footer {
+  background:#102f22;
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+.muted {color:#65736a}
+@media(max-width:600px) {
+  .items {grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <p>🎄 CAMPANHA DE NATAL • 20/12/2026</p>
+  <h1>Natal Solidário<br>
+  <span class="gold">Barril Fest</span></h1>
+  <p>Faça uma Criança Sorrir!</p>
+  <p>
+    Ajude a levar alegria para aproximadamente
+    30 a 40 crianças.
+  </p>
+  <a class="btn btn-gold" href="#doar">❤️ Quero ajudar</a>
+</header>
+
+<main class="wrap">
+
+<section class="card">
+  <h2>🎁 Nossa meta é espalhar alegria</h2>
+  <p>Ajude a preparar um Natal especial
+  para as crianças do Jardim Germânia.</p>
+
+  <div class="amount">R$ 2.000,00</div>
+
+  <div class="progress">
+    <span id="progressFill"></span>
+  </div>
+
+  <strong id="raised">R$ 0,00 arrecadados</strong>
+  <p class="muted">Meta: R$ 2.000,00</p>
+</section>
+
+<section class="card">
+  <h2>Como utilizaremos as doações?</h2>
+
+  <div class="items">
+    <div class="item">
+      🍬 <b>Doces e guloseimas</b>
+      <p>Para adoçar a comemoração.</p>
+    </div>
+
+    <div class="item">
+      🍽️ <b>Comidas e bebidas</b>
+      <p>Para compartilhar um momento especial.</p>
+    </div>
+
+    <div class="item">
+      🧸 <b>Brinquedos</b>
+      <p>Presentes para as crianças.</p>
+    </div>
+
+    <div class="item">
+      🎅 <b>Fantasia de Papai Noel</b>
+      <p>Para deixar a festa mágica.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card" id="doar">
+  <h2>💚 Faça sua doação</h2>
+  <p>Qualquer valor faz a diferença!</p>
+
+  <div class="pixbox">
+    <p>Chave PIX (celular):</p>
+    <div class="pixkey" id="pixKey">
+      11997645653
+    </div>
+
+    <br>
+
+    <button class="btn btn-gold" id="copyPix">
+      📋 Copiar chave PIX
+    </button>
+  </div>
+
+  <p class="muted">
+    Confira os dados do destinatário no aplicativo
+    do seu banco antes de confirmar a transferência.
+  </p>
+
+  <a class="btn btn-red"
+  href="https://wa.me/5511997645653"
+  target="_blank" rel="noopener">
+    💬 Falar com o organizador
+  </a>
+
+  <p>Contato: (11) 99764-5653</p>
+</section>
+
+<section class="card">
+  <h2>📍 Quando e onde?</h2>
+  <p>📅 20 de dezembro de 2026</p>
+  <p>📌 Jardim Germânia – São Paulo/SP</p>
+  <p>👧🧒 Aproximadamente 30 a 40 crianças</p>
+</section>
+
+<section class="card">
+  <h2>🤝 Transparência</h2>
+  <p>
+    Esta campanha tem como objetivo arrecadar
+    R$ 2.000,00 para realizar o Natal Solidário
+    Barril Fest.
+  </p>
+  <p>
+    Após o evento, será compartilhada uma
+    prestação de contas com os valores recebidos
+    e os itens adquiridos.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <h3>Natal Solidário Barril Fest 🎄</h3>
+  <p>Faça uma Criança Sorrir ❤️</p>
+  <p>20/12/2026 • Jardim Germânia – SP</p>
+</footer>
+
+<script>
+// Atualize este valor conforme as doações confirmadas.
+const totalArrecadado = 0;
+const meta = 2000;
+
+const valor = Math.max(0, Math.min(totalArrecadado, meta));
+const percentual = valor / meta * 100;
+
+document.getElementById("progressFill").style.width =
+  percentual + "%";
+
+document.getElementById("raised").textContent =
+  valor.toLocaleString("pt-BR", {
+    style:"currency",
+    currency:"BRL"
+  }) + " arrecadados";
+
+document.getElementById("copyPix").addEventListener(
+  "click", async () => {
+    const chave = document.getElementById("pixKey").textContent.trim();
+
+    try {
+      await navigator.clipboard.writeText(chave);
+      alert("Chave PIX copiada!");
+    } catch (error) {
+      alert("Não foi possível copiar automaticamente. Selecione a chave PIX.");
+    }
+  }
+);
+</script>
+
+</body>
+</html>
